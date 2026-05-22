@@ -118,7 +118,7 @@ A organização do projeto (pastas, ferramentas de build, gerenciador de pacotes
 
 ## Entrega
 
-Envie o código funcional junto com uma breve descrição do que foi implementado e instruções de execução do projeto. Siga as instruções de entrega fornecidas pelo time de recrutamento (repositório, branch, pull request ou outro meio indicado).
+Envie o link do seu repositório GitHub para o time avaliar a sua entrega.
 
 ---
 
